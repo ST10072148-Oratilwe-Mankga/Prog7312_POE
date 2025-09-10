@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon />
+    <StartupObject>MunicipalServicesApp.Program</StartupObject>
+    <AssemblyTitle>Municipal Services Application</AssemblyTitle>
+    <AssemblyDescription>A community-centered municipal services reporting application for South African municipalities</AssemblyDescription>
+    <AssemblyProduct>Municipal Services App</AssemblyProduct>
+    <AssemblyCopyright>Copyright © 2025 - Student Assignment</AssemblyCopyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyFileVersion>1.0.0.0</AssemblyFileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
+</Project>

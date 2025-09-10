@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|c:\\users\\latitude 7480\\downloads\\prog7312-part 1\\municipalservicesapp\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|c:\\users\\latitude 7480\\downloads\\prog7312-part 1\\municipalservicesapp\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|c:\\users\\latitude 7480\\downloads\\prog7312-part 1\\municipalservicesapp\\mainmenuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|solutionrelative:mainmenuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|c:\\users\\latitude 7480\\downloads\\prog7312-part 1\\municipalservicesapp\\reportedissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-123456789012}|MunicipalServicesApp.csproj|solutionrelative:reportedissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenuForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\MainMenuForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainMenuForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\MainMenuForm.Designer.cs",
+              "RelativeToolTip": "MainMenuForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:22:21.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-09-11T07:24:11.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportedIssue.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\ReportedIssue.cs",
+              "RelativeDocumentMoniker": "ReportedIssue.cs",
+              "ToolTip": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\ReportedIssue.cs",
+              "RelativeToolTip": "ReportedIssue.cs",
+              "ViewState": "AgIAAIQAAAAA/v///78twJsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:20:38.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\Latitude 7480\\Downloads\\Prog7312-part 1\\MunicipalServicesApp\\MainMenuForm.cs",
+              "RelativeToolTip": "MainMenuForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T21:35:14.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

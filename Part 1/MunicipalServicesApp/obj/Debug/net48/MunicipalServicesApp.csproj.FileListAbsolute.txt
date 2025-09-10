@@ -1,0 +1,12 @@
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.csproj.AssemblyReference.cache
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.AssemblyInfoInputs.cache
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.AssemblyInfo.cs
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.csproj.CoreCompileInputs.cache
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.sourcelink.json
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\bin\Debug\net48\MunicipalServicesApp.exe.config
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\bin\Debug\net48\MunicipalServicesApp.exe
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\bin\Debug\net48\MunicipalServicesApp.pdb
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.exe
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.pdb
+C:\Users\Latitude 7480\Downloads\Prog7312-part 1\MunicipalServicesApp\obj\Debug\net48\MunicipalServicesApp.exe.config
